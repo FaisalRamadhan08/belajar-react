@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Belajar React</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <!-- Don't use this in production: -->
+    <!-- Penerjemah text menjadi js menggunakan bable -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+
+<!-- jsx: ekstensi sintaks untuk js mendeskripsikan UI dengan sintaks seperti HTML -->
+
+<!-- 3 Aturan JSX 
+1. Selalu mengembalikan satu elemen (bisa dg <> </>)
+2.  Selalu tutup semua tag, 
+3. Gunakan camelCase untuk atribut
+-->
+
+<!-- Core Concepts
+1. Components : UI yg bs dipecah menjadi bagian2 kecil dan reuseable
+2. Props
+3. State 
+-->
+
+<body>
+    <div id="root"></div>
+    <script type="text/babel">
+        const container = document.getElementById("root"); const root = ReactDOM.createRoot(container); function Header({author}) { return (
+        <h1>Belajar React {author ? author : 'Faisal'} 🚀</h1>); } function HomePage() { return (
+        <>
+            <Header />
+            <Header author="Fajar" />
+            </> ); } root.render(
+            <HomePage />);
+    </script>
+</body>
+
+</html>
